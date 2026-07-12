@@ -2,7 +2,7 @@
 
 Guía completa para instalar CachyOS + Omarchy con drivers NVIDIA 580xx.
 
-## 🖥️ Parte 1: Instalación de CachyOS (Particionado)
+## 🖥️ Parte 1: Instalación de CachyOS (Particionado) (para dual boot)
 
 ### Esquema de particiones recomendado:
 
